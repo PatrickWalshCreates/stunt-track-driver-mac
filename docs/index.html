@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hot Wheels Stunt Track Driver 1 and 2 for Apple Silicon</title>
+<meta name="description" content="Play your own copies of Hot Wheels Stunt Track Driver 1 and 2 natively on an Apple Silicon Mac. Rebuilt in C from your discs, on your computer.">
+<meta property="og:title" content="Hot Wheels Stunt Track Driver 1 and 2 for Apple Silicon">
+<meta property="og:image" content="https://patrickwalshcreates.github.io/stunt-track-driver-mac/launcher.png">
+<link rel="icon" href="icon.png">
+<style>
+:root{--ink:#070b1c;--navy:#0d1a45;--card:#0b1230f2;--track:#ff7a12;--edge:#bd3608;--sun:#ffc928;--paper:#eef2ff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--paper);font:1.0625rem/1.6 system-ui,sans-serif;background:var(--ink) conic-gradient(var(--navy) 25%,var(--ink) 0 50%,var(--navy) 0 75%,var(--ink) 0) 0 0/112px 112px fixed}
+main{max-width:66rem;margin:auto;padding:3rem 1.25rem 4rem}
+h1,h2{line-height:1.08;text-wrap:balance;font-stretch:expanded;font-weight:900}
+h1{font-size:clamp(2.2rem,5.4vw,3.6rem);margin:0 0 1rem;color:var(--sun);text-shadow:0 3px 0 var(--edge),0 0 28px #000}
+h2{font-size:1.45rem;margin:0 0 .9rem;color:var(--sun)}
+a{color:var(--sun)}
+.hero{display:grid;grid-template-columns:1fr 1.2fr;gap:2.5rem;align-items:center;margin-bottom:3rem}
+.hero p{font-size:1.2rem;margin:0 0 1.6rem;text-shadow:0 1px 4px #000}
+.hero img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 14px 44px #000c}
+.get{display:inline-block;background:linear-gradient(var(--sun),var(--track));color:#170b00;font-weight:800;font-size:1.2rem;padding:.8rem 1.6rem;border-radius:10px;text-decoration:none;box-shadow:0 3px 12px #000a}
+.get:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.small{display:block;margin-top:.8rem;font-size:.95rem;text-shadow:0 1px 4px #000}
+section:not(.hero){background:var(--card);border-radius:12px;border-top:10px solid var(--track);box-shadow:inset 0 2px 0 var(--edge),0 8px 24px #0009;padding:1.5rem 1.8rem;margin-bottom:1.75rem}
+section>p{margin-top:0}section>:last-child{margin-bottom:0}
+ol,ul{margin-top:0;padding-left:1.4rem}li{margin-bottom:.6rem}li::marker{color:var(--track);font-weight:800}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1.75rem}
+footer{font-size:.92rem;text-shadow:0 1px 4px #000}
+@media(max-width:52rem){.hero,.pair{grid-template-columns:1fr}.pair{gap:0}main{padding-top:2rem}section:not(.hero){padding:1.2rem}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+<div>
+<h1>Hot Wheels Stunt Track Driver 1 and 2, on Apple Silicon</h1>
+<p>Bring your own discs. The launcher translates the original games to C and builds them as native Mac programs, right on your computer.</p>
+<a class="get" href="https://github.com/PatrickWalshCreates/stunt-track-driver-mac/releases/latest/download/Stunt-Track-Driver-Mac.dmg">Download for Mac</a>
+<span class="small"><strong><a id="version" href="https://github.com/PatrickWalshCreates/stunt-track-driver-mac/releases/latest">Version 0.1.0</a></strong></span>
+<span class="small">Free. Apple Silicon with macOS 15 or later. A version for modern Windows is planned.</span>
+</div>
+<img src="launcher.png" width="1520" height="946" alt="The launcher, with a card for each game asking for its disc image">
+</section>
+
+<section>
+<h2>Get it running</h2>
+<ol>
+<li>Drag the app from the disk image to Applications, then open it.</li>
+<li>macOS blocks it the first time, because the app isn’t notarized by Apple. Go to <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li>
+<li>Click <strong>Choose Disc</strong> and pick the ISO image of your CD. If your Mac lacks Apple’s free Command Line Tools, the launcher offers to install them.</li>
+<li>Wait about half a minute, then click <strong>Play</strong>.</li>
+</ol>
+</section>
+
+<div class="pair">
+<section>
+<h2>What you need</h2>
+<ul>
+<li>An ISO image of your own English CD: <em>Hot Wheels Stunt Track Driver</em> (1998), <em>Stunt Track Driver 2: Get’n Dirty</em> (2000), or both. No game files are included or offered here.</li>
+<li>A Mac with Apple Silicon and macOS 15 or later.</li>
+<li>1.5 GB of free space while building. The finished games take about 520 and 620 MB.</li>
+</ul>
+</section>
+<section>
+<h2>What to expect</h2>
+<ul>
+<li>The original games, with all six tracks each, films, sound and saves.</li>
+<li>The track builders: the garage in the first game, the editor in the second.</li>
+<li>Game 2’s cars, tracks and menus drawn sharper, at up to 1920 × 1440. Game 1 keeps its original 640 × 480.</li>
+<li><strong>F1</strong> opens settings for the picture, sound and controls, and can open every track.</li>
+<li>Tested on one Mac so far. Gamepads are untested.</li>
+</ul>
+</section>
+</div>
+
+<section>
+<h2>About</h2>
+<p>The original 32-bit Windows games, translated to C and compiled to run natively on Apple Silicon. New C code takes the place of the old Windows and DirectX parts they relied on. The games’ own logic stays as it was.</p>
+<p>By PatrickWalshCreates. Built with the original <a href="https://github.com/sanyokkua/nfs-classics-pc-recompile">NFS Classics for Apple Silicon</a> project by Oleksandr Kostenko (sanyokkua), with guidance from a very helpful AI.</p>
+</section>
+
+<footer>
+<p><a href="https://github.com/PatrickWalshCreates/stunt-track-driver-mac">Source code</a> under GPL-3.0-or-later. Something wrong? <a href="https://github.com/PatrickWalshCreates/stunt-track-driver-mac/issues">Report it</a>.</p>
+<p>Unofficial fan project, not affiliated with or endorsed by Mattel. Hot Wheels is a trademark of Mattel, Inc.</p>
+</footer>
+</main>
+<script>
+// The version above is the one when this page was written; ask GitHub for the newest. If that fails, the written one stays.
+fetch('https://api.github.com/repos/PatrickWalshCreates/stunt-track-driver-mac/releases/latest').then(r => r.ok ? r.json() : Promise.reject()).then(r => {
+  const day = new Date(r.published_at).toLocaleDateString('en-US', {year: 'numeric', month: 'long', day: 'numeric'});
+  document.getElementById('version').textContent = `Version ${r.tag_name.replace(/^v/, '')}, ${day}`;
+}).catch(() => {});
+</script>
+</body>
+</html>

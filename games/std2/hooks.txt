@@ -1,0 +1,2 @@
+# functions of stunt2.exe that game.c replaces or wraps
+0x004a2210

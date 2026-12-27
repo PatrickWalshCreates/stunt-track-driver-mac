@@ -1,0 +1,3 @@
+# Hooks for recomp/x86lift.py --hooks (stunt.exe). The hooks are defined in games/std1/*.c.
+0x00428cd4   # the mouse's movement since the last call (eax: x out, edx: y out): the pointer stays under the real one (game.c)
+0x00414e88   # shows the finished 640x480 picture: at most 60 a second (game.c)

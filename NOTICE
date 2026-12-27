@@ -1,0 +1,18 @@
+Stunt Track Driver for Apple Silicon
+Unofficial fan project, GPL-3.0-or-later (see LICENSE).
+
+Built on Need for Speed Classics PC 0.2.1, Copyright (C) 2026 Oleksandr Kostenko and contributors, GPL-3.0-or-later.
+The files in recomp/ and runtime/ are from it, some of them changed for these games in December 2026. The released app
+includes its x86 lifter and runtime. The original project: https://github.com/sanyokkua/nfs-classics-pc-recompile
+The exact source of the version used:
+https://github.com/PatrickWalshCreates/nfs-classics-pc-recompile/tree/5c338862f94eca4cd57bc92df24980d7f23582a0
+
+The released app also includes, unchanged:
+- Capstone by Nguyen Anh Quynh, BSD-3-Clause, https://github.com/capstone-engine/capstone
+- SDL3 by Sam Lantinga and contributors, Zlib, https://github.com/libsdl-org/SDL
+- MoltenVK by the Khronos Group, Apache-2.0, https://github.com/KhronosGroup/MoltenVK
+The runtime also contains Dear ImGui (MIT) and Roboto (Apache-2.0).
+Their license texts are in the app under Contents/Resources/kit/licenses.
+
+No game code or data is part of this project or its releases. The games are built on the player's computer from their
+own discs. Hot Wheels is a trademark of Mattel, Inc. This project is not affiliated with or endorsed by Mattel.
